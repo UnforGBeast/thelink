@@ -33,11 +33,11 @@ dependencies = [
 link = "thelink.cli:main"
 
 [project.urls]
-Repository = "https://github.com/your-org/the-link"
+Repository = "https://github.com/UnforGBeast/thelink"
 
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["thelink*"]
 
 [tool.setuptools.package-data]
-thelink = ["py.typed"]
+thelink = ["py.typed", "memory/*.js"]
